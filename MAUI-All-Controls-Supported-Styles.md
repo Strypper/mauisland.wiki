@@ -3,7 +3,7 @@
 
 ***
 
-## 1. Properties List
+## 1. Properties List Style
 Properties list is use to define what the control capable of with it properties. This is a requirement for every page to contain it so that the users could quickly see what they can do with control.
 
 ![image](https://user-images.githubusercontent.com/32596308/211276770-2b3a705b-e58e-4991-b3d8-7b9157dd3e15.png)
