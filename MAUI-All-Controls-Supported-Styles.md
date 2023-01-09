@@ -72,6 +72,17 @@ Properties list is use to define what the control capable of with it properties.
 </x:String>
 ```
 
+### 4. Create the collectionview
+```xml
+<Frame Style="{x:StaticResource DocumentContentFrameStyle}">
+    <CollectionView
+        Footer="{x:StaticResource PropertiesListFooter}"
+        Header="{x:StaticResource PropertiesListHeader}"
+        ItemsSource="{x:StaticResource PropertyItemsSource}"
+        Style="{x:StaticResource PropertiesListStyle}" />
+</Frame>
+```
+
 ## 2. Document Content Frame Style
 This frame control provides a visual separation for the document more easily organized. And it also fixes some of the issues of MAUI that current targeting wrong styles on each platform by default use this to the frame that wrap around a text document or a control example.
 
