@@ -86,6 +86,15 @@ Properties list is use to define what the control capable of with it properties.
 
 ## 2. Document Content Frame Style
 This frame control provides a visual separation for the document more easily organized. And it also fixes some of the issues of MAUI that current targeting wrong styles on each platform by default use this to the frame that wrap around a text document or a control example.
+### Usage
+```xml
+<Frame Style="{x:StaticResource DocumentContentFrameStyle}">
+    <Label Text="{x:StaticResource ControlInfo}" />
+</Frame>
+```
+```xml
+Style="{x:StaticResource DocumentContentFrameStyle}"
+```
 
 ## 3. Document Section Title Style
 ## 4. Bullet List Header Template
