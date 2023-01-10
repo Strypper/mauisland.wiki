@@ -11,7 +11,7 @@ Properties list is use to define what the control capable of with it properties.
 ### 1. Define the data source directly from your page
 ```xml
 
-        <x:Array x:Key="PropertyItemsSource" Type="{x:Type x:String}">
+        <x:Array x:Key="PropertiesItemsSource" Type="{x:Type x:String}">
             <x:String>
                 <![CDATA[
                                 <strong style="color:blue">Minimum</strong>, of type <strong style="color:blue">double</strong>, is the minimum of the range, with a default value of 0.
