@@ -54,11 +54,15 @@ classDiagram
 dotnet cake --group DESIRE_GROUP --name CONTROL_NAME --cardDetail CARD_DETAIL --originalDocumentUrl URL
 ```
 
-### Available groups
+#### Available groups 📂
 - `BuiltIn` - [MAUI built-in controls](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/?view=net-maui-7.0)
 - `Syncfusion` - [Syncfusion controls for MAUI](https://www.syncfusion.com/maui-controls)
 - `Toolkit` - [Maui Community Toolkit](https://github.com/CommunityToolkit/Maui)
-- `CardDetail` - Provde detail information for this card ℹ️
-- `OriginalDocumentUrl` - Provide the card original documentation📄 
+
+#### Card Detail ℹ️
+`CARD_DETAIL` - Provide details and information for this card ℹ️, you should copy the overall stuff from the original documentation.
+
+#### Original document URL 📄
+`URL` - Provide the card's original documentation📄 
 
 NOTE: We can add any new group we want.
