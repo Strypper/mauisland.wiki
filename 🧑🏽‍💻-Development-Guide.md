@@ -48,7 +48,7 @@ classDiagram
   class ButtonPageViewModel
 ```
 
-## Use script
+## .NET Cake - Use script
 
 ```
 dotnet cake --group DESIRE_GROUP --name CONTROL_NAME --cardDetail CARD_DETAIL --originalDocumentUrl URL
