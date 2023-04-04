@@ -2,7 +2,7 @@
 - Coding guidelines: [Naxam coding guidelines and pactices](https://github.com/NAXAM/guidelines-n-practices)
 
 
-# How to create demo page for a control
+# How to create demo page for a control in Gallery 📝
 
 ## The steps
 - Create a folder under `Gallery/Pages/{control-group}`
@@ -48,7 +48,7 @@ classDiagram
   class ButtonPageViewModel
 ```
 
-## .NET Cake - Use script
+## .NET Cake 🍰 - Use script
 
 ```
 dotnet cake --group DESIRE_GROUP --name CONTROL_NAME --cardDetail CARD_DETAIL --originalDocumentUrl URL
