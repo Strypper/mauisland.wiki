@@ -1,9 +1,9 @@
 # Expose event handlers of a ContentView
 ## Overview
-### Pros 👍🏽:
+### Pros 👍🏽
 1. Traditional approach
 2. Easy to understand
-### Cons 👎🏽:
+### Cons 👎🏽
 1. Clunky to setup
 2. Outdated 
 3. Tightly coupled
