@@ -1,5 +1,5 @@
 # Expose event handlers of a ContentView
-## Overview
+## ℹ️ Overview
 ### Pros 👍🏽
 1. Traditional approach
 2. Easy to understand
@@ -7,7 +7,7 @@
 1. Clunky to setup
 2. Outdated 
 3. Tightly coupled
-## Example
+## 📄Example
 ### XAML
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
