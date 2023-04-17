@@ -60,3 +60,7 @@ private void PetProfileCardContentView_PetCardTapped(PetProfileCardModel petProf
 # Expose command of a ContentView
 
 # Publish and Subscribe pattern
+
+# Source generator
+## Observable Properties
+## Relay Commands
