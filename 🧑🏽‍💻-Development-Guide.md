@@ -58,6 +58,8 @@ dotnet cake --group DESIRE_GROUP --name CONTROL_NAME --cardDetail CARD_DETAIL --
 - `BuiltIn` - [MAUI built-in controls](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/?view=net-maui-7.0)
 - `Syncfusion` - [Syncfusion controls for MAUI](https://www.syncfusion.com/maui-controls)
 - `Toolkit` - [Maui Community Toolkit](https://github.com/CommunityToolkit/Maui)
+- `Community` - Open source projects
+- `Material` - [MDC-MAUI](https://mdc-maui.github.io/)
 
 #### Card Detail ℹ️
 `CARD_DETAIL` - Provide details and information for this card ℹ️, you should copy the overall stuff from the original documentation.
